@@ -1,0 +1,44 @@
+# Colab runtime data
+/input/*
+!/input/.gitkeep
+/output/*
+!/output/.gitkeep
+/weights/
+/checkpoints/
+/logs/
+/runtime/
+/video2x-runtime/
+/squashfs-root/
+video2x-append-probe-*.bin
+*.AppImage
+*.bin
+*.param
+*.log
+*.tmp
+*.part
+
+# Video files
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[tT][sS]
+*.[nN][uU][tT]
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+
+# Local credentials
+.env
+.env.*
+credentials*.json
+client_secret*.json
+application_default_credentials.json
+*.pem
+*.key
